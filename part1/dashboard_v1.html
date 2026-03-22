@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Japan Inbound Immigration Dashboard v1</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+  </head>
+  <body class="page-shell v1" data-version="v1">
+    <main class="dashboard">
+      <section class="hero">
+        <div class="hero-card">
+          <div class="eyebrow">Version 1</div>
+          <h1>Japan Inbound Immigration Trends by Region and Nationality</h1>
+          <p>
+            A first-pass interactive dashboard built from the Kaggle Japan inbound
+            immigration dataset. It emphasizes overall growth, regional composition,
+            and the leading nationalities across the 1950-2005 period.
+          </p>
+          <div class="hero-meta">
+            <span>Dataset coverage: 1950-2005</span>
+            <span>Interaction: year slider + region focus</span>
+            <span>Goal: explore trends before design refinement</span>
+          </div>
+        </div>
+
+        <aside class="control-panel">
+          <div class="control-row">
+            <div class="control-label">
+              <span>Selected year</span>
+              <span id="yearValue">2005</span>
+            </div>
+            <input class="range-input" id="yearRange" type="range" />
+            <div class="control-subtext">Use the slider to inspect a different year.</div>
+          </div>
+
+          <div class="control-row">
+            <label class="control-label" for="regionSelect">Region focus</label>
+            <select class="select-input" id="regionSelect">
+              <option value="all">All regions</option>
+            </select>
+            <div class="control-subtext">
+              Filters nationality charts and the historical heatmap.
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="metrics" id="metrics"></section>
+
+      <div class="section-caption">Exploration canvas</div>
+      <section class="grid">
+        <article class="chart-card span-8">
+          <h2 class="card-title">Total vs regional arrivals over time</h2>
+          <p class="card-subtitle">
+            Total inbound immigration is shown with all six regional totals on the same view.
+          </p>
+          <div class="chart" id="trendChart"></div>
+        </article>
+
+        <article class="insight-card span-4">
+          <h2 class="card-title">Quick insights</h2>
+          <p class="card-subtitle">
+            Auto-generated observations for the selected year and region.
+          </p>
+          <ol class="insight-list" id="insights"></ol>
+        </article>
+
+        <article class="chart-card span-6">
+          <h2 class="card-title">Regional composition</h2>
+          <p class="card-subtitle">
+            Stacked columns show how each region contributes to annual totals.
+          </p>
+          <div class="chart short" id="compositionChart"></div>
+        </article>
+
+        <article class="chart-card span-6">
+          <h2 class="card-title">Top nationalities in the selected year</h2>
+          <p class="card-subtitle">
+            A ranked bar chart of the largest nationality groups in the current filter.
+          </p>
+          <div class="chart short" id="countryChart"></div>
+        </article>
+
+        <article class="chart-card span-12">
+          <h2 class="card-title">Heatmap of leading nationality trends</h2>
+          <p class="card-subtitle">
+            The strongest current nationalities are tracked across the entire time range.
+          </p>
+          <div class="chart short" id="focusChart"></div>
+        </article>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

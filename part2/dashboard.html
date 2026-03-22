@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Whoop Recovery Coach</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+  </head>
+  <body class="part2-page">
+    <main class="canvas">
+      <section class="hero-block">
+        <div class="eyebrow">Part 2 Implementation</div>
+        <h1>Whoop Recovery Coach in D3.js</h1>
+        <p>
+          This mobile dashboard implements the first sketch as an interactive D3 prototype.
+          It uses a sample user selector to simulate a personalized Whoop-style experience
+          while keeping the underlying dataset real.
+        </p>
+      </section>
+
+      <section class="app-shell">
+        <div class="app-phone">
+          <div class="app-phone-inner">
+            <div class="top-row">
+              <div>
+                <div class="eyebrow">Mobile View</div>
+                <h1>Recovery Coach</h1>
+                <div class="profile-copy" id="profileCopy">Loading user data...</div>
+              </div>
+            </div>
+
+            <section class="control-card">
+              <label for="userSelect">Sample user</label>
+              <select id="userSelect"></select>
+            </section>
+
+            <section class="app-card">
+              <h2>Daily readiness</h2>
+              <p>Latest values for recovery, sleep, HRV, and resting heart rate.</p>
+              <div class="summary-grid" id="summaryGrid"></div>
+            </section>
+
+            <section class="app-card">
+              <h2>Recovery trend</h2>
+              <p>Recent 21-day trend with low, medium, and high recovery zones.</p>
+              <div class="chart-wrap" id="recoveryTrend"></div>
+            </section>
+
+            <section class="app-card">
+              <h2>Sleep stages</h2>
+              <p>Last 7 nights split into light, REM, and deep sleep hours.</p>
+              <div class="chart-wrap" id="sleepStages"></div>
+            </section>
+
+            <section class="app-card">
+              <h2>Activity mix</h2>
+              <p>Top activities in the last 30 days, ranked by frequency.</p>
+              <div class="chart-wrap" id="activityMix"></div>
+            </section>
+
+            <div class="footer-note">Data source: Whoop Fitness Dataset (Kaggle)</div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="./dashboard.js"></script>
+  </body>
+</html>

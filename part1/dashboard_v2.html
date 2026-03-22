@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Japan Inbound Immigration Dashboard v2</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+  </head>
+  <body class="page-shell v2" data-version="v2">
+    <main class="dashboard">
+      <section class="hero">
+        <div class="hero-card">
+          <div class="eyebrow">Version 2</div>
+          <h1>Japan Inbound Immigration Dashboard</h1>
+          <p>
+            This revised dashboard improves grouping, color consistency, and label readability.
+            The main story starts with total inbound growth, then shows regional shares, and
+            finally drills down into the most important nationalities for a selected year.
+          </p>
+          <div class="hero-meta">
+            <span>Cleaner visual hierarchy</span>
+            <span>Consistent region palette</span>
+            <span>Horizontal ranking for long labels</span>
+          </div>
+        </div>
+
+        <aside class="control-panel">
+          <div class="control-row">
+            <div class="control-label">
+              <span>Selected year</span>
+              <span id="yearValue">2005</span>
+            </div>
+            <input class="range-input" id="yearRange" type="range" />
+            <div class="control-subtext">The ranking and comparison views respond to this year.</div>
+          </div>
+
+          <div class="control-row">
+            <label class="control-label" for="regionSelect">Region focus</label>
+            <select class="select-input" id="regionSelect">
+              <option value="all">All regions</option>
+            </select>
+            <div class="control-subtext">
+              Focus the lower charts on one region to reduce clutter.
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="metrics" id="metrics"></section>
+
+      <div class="section-caption">Story-first layout</div>
+      <section class="grid">
+        <article class="chart-card span-8">
+          <h2 class="card-title">Total inbound immigration</h2>
+          <p class="card-subtitle">
+            A single emphasized trend line foregrounds the long-run growth story.
+          </p>
+          <div class="chart" id="trendChart"></div>
+        </article>
+
+        <article class="insight-card span-4">
+          <h2 class="card-title">Narrative takeaways</h2>
+          <p class="card-subtitle">
+            These observations summarize what the selected views currently show.
+          </p>
+          <ol class="insight-list" id="insights"></ol>
+        </article>
+
+        <article class="chart-card span-7">
+          <h2 class="card-title">Regional share through time</h2>
+          <p class="card-subtitle">
+            Regions keep the same colors everywhere, making comparison easier across charts.
+          </p>
+          <div class="chart short" id="compositionChart"></div>
+        </article>
+
+        <article class="chart-card span-5">
+          <h2 class="card-title">Top nationalities for the selected year</h2>
+          <p class="card-subtitle">
+            Horizontal ranking improves label legibility and preserves descending order.
+          </p>
+          <div class="chart short" id="countryChart"></div>
+        </article>
+
+        <article class="chart-card span-12">
+          <h2 class="card-title">Top nationality trajectories</h2>
+          <p class="card-subtitle">
+            Tracks the strongest current nationalities so the dashboard can show continuity, not
+            only a single-year ranking.
+          </p>
+          <div class="chart short" id="focusChart"></div>
+        </article>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Whoop Mobile Dashboard Sketches</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="part2-page">
+    <main class="canvas">
+      <section class="hero-block">
+        <div class="eyebrow">Part 2 Sketches</div>
+        <h1>Three Mobile Dashboard Concepts for the Whoop Dataset</h1>
+        <p>
+          Each sketch follows Gestalt grouping, clear visual hierarchy, and Bertin's
+          encodings for position, size, and color. The concepts deliberately focus on
+          different mobile use cases instead of forcing every metric into one screen.
+        </p>
+      </section>
+
+      <section class="sketch-grid">
+        <article class="sketch-card">
+          <h2>Concept 1. Recovery Coach</h2>
+          <p>
+            A morning readiness screen centered on recovery, sleep, HRV, and workout load.
+            It is designed to answer: “How ready am I to train today?”
+          </p>
+          <div class="phone">
+            <div class="phone-inner">
+              <div class="phone-header"><span>9:41</span><span>Recovery Coach</span><span>100%</span></div>
+              <h3 class="phone-title">Good morning, Basar</h3>
+              <div class="phone-subtitle">Start with readiness, then scan the last 7 days.</div>
+
+              <section class="section">
+                <div class="section-title"><span>Today’s readiness</span><span class="muted">High</span></div>
+                <div class="metric-pill-row">
+                  <div class="metric-pill">
+                    <div class="metric-label">Recovery</div>
+                    <strong style="color:#16a34a">82%</strong>
+                  </div>
+                  <div class="metric-pill">
+                    <div class="metric-label">Sleep</div>
+                    <strong>7.8h</strong>
+                  </div>
+                  <div class="metric-pill">
+                    <div class="metric-label">HRV</div>
+                    <strong>91</strong>
+                  </div>
+                </div>
+              </section>
+
+              <section class="section">
+                <div class="section-title"><span>Recovery trend</span><span class="muted">7 days</span></div>
+                <div class="line-box">
+                  <svg viewBox="0 0 280 148" preserveAspectRatio="none">
+                    <path d="M0 118 L28 96 L56 102 L84 84 L112 92 L140 60 L168 52 L196 58 L224 34 L252 44 L280 18" fill="none" stroke="#2563eb" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path d="M0 120 L28 118 L56 110 L84 108 L112 100 L140 92 L168 76 L196 82 L224 64 L252 70 L280 52" fill="none" stroke="#ea580c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"></path>
+                  </svg>
+                </div>
+                <div class="legend-row">
+                  <span class="legend-item"><span class="swatch" style="background:#2563eb"></span>Recovery</span>
+                  <span class="legend-item"><span class="swatch" style="background:#ea580c"></span>Strain target</span>
+                </div>
+              </section>
+
+              <section class="section">
+                <div class="section-title"><span>Tonight’s advice</span><span class="tag">Action</span></div>
+                <div class="list">
+                  <div class="list-item"><span>Train moderately</span><span class="tag">12-14 strain</span></div>
+                  <div class="list-item"><span>Protect sleep window</span><span class="tag">Before 23:00</span></div>
+                  <div class="list-item"><span>Hydration reminder</span><span class="tag">+500 ml</span></div>
+                </div>
+              </section>
+            </div>
+          </div>
+        </article>
+
+        <article class="sketch-card">
+          <h2>Concept 2. Workout Focus</h2>
+          <p>
+            A training screen focused on workout mix, time of day, heart-rate zones, and
+            activity strain. It is designed to answer: “How am I training this week?”
+          </p>
+          <div class="phone">
+            <div class="phone-inner">
+              <div class="phone-header"><span>9:41</span><span>Workout Focus</span><span>5 sessions</span></div>
+              <h3 class="phone-title">Weekly training load</h3>
+              <div class="phone-subtitle">Shows activity balance first, then workout intensity.</div>
+
+              <section class="section">
+                <div class="section-title"><span>Activity mix</span><span class="muted">This week</span></div>
+                <div class="mini-bars">
+                  <svg viewBox="0 0 280 132" preserveAspectRatio="none">
+                    <rect x="16" y="26" width="28" height="90" rx="8" fill="#2563eb"></rect>
+                    <rect x="60" y="42" width="28" height="74" rx="8" fill="#0f766e"></rect>
+                    <rect x="104" y="58" width="28" height="58" rx="8" fill="#ea580c"></rect>
+                    <rect x="148" y="70" width="28" height="46" rx="8" fill="#7c3aed"></rect>
+                    <rect x="192" y="82" width="28" height="34" rx="8" fill="#db2777"></rect>
+                  </svg>
+                </div>
+                <div class="legend-row">
+                  <span class="legend-item"><span class="swatch" style="background:#2563eb"></span>Running</span>
+                  <span class="legend-item"><span class="swatch" style="background:#0f766e"></span>HIIT</span>
+                  <span class="legend-item"><span class="swatch" style="background:#ea580c"></span>Weights</span>
+                </div>
+              </section>
+
+              <section class="section">
+                <div class="section-title"><span>Heart-rate zones</span><span class="muted">Session</span></div>
+                <div class="chart-box">
+                  <div class="bar" style="height:32px;background:#dbeafe"></div>
+                  <div class="bar" style="height:52px;background:#93c5fd"></div>
+                  <div class="bar" style="height:80px;background:#60a5fa"></div>
+                  <div class="bar" style="height:98px;background:#2563eb"></div>
+                  <div class="bar" style="height:54px;background:#1d4ed8"></div>
+                </div>
+              </section>
+
+              <section class="section">
+                <div class="section-title"><span>Training notes</span><span class="muted">Highlights</span></div>
+                <div class="list">
+                  <div class="list-item"><span>Best time to train</span><span class="tag">Morning</span></div>
+                  <div class="list-item"><span>Highest strain activity</span><span class="tag">HIIT</span></div>
+                  <div class="list-item"><span>Longest session type</span><span class="tag">Cycling</span></div>
+                </div>
+              </section>
+            </div>
+          </div>
+        </article>
+
+        <article class="sketch-card">
+          <h2>Concept 3. Sleep & Biometrics</h2>
+          <p>
+            A nightly recovery screen centered on sleep stages, wake-ups, respiratory rate,
+            resting heart rate, and HRV. It is designed to answer: “How well did I recover?”
+          </p>
+          <div class="phone">
+            <div class="phone-inner">
+              <div class="phone-header"><span>9:41</span><span>Sleep & Biometrics</span><span>Night review</span></div>
+              <h3 class="phone-title">Recovery from sleep</h3>
+              <div class="phone-subtitle">Combines stage breakdown with cardio recovery signals.</div>
+
+              <section class="section">
+                <div class="section-title"><span>Sleep stages</span><span class="muted">Last night</span></div>
+                <div class="chart-box" style="gap:0;background:#f8fafc;height:48px;padding:0;overflow:hidden">
+                  <div style="width:44%;background:#bfdbfe;height:48px"></div>
+                  <div style="width:24%;background:#60a5fa;height:48px"></div>
+                  <div style="width:18%;background:#2563eb;height:48px"></div>
+                  <div style="width:14%;background:#e2e8f0;height:48px"></div>
+                </div>
+                <div class="legend-row">
+                  <span class="legend-item"><span class="swatch" style="background:#bfdbfe"></span>Light</span>
+                  <span class="legend-item"><span class="swatch" style="background:#60a5fa"></span>REM</span>
+                  <span class="legend-item"><span class="swatch" style="background:#2563eb"></span>Deep</span>
+                  <span class="legend-item"><span class="swatch" style="background:#e2e8f0"></span>Awake</span>
+                </div>
+              </section>
+
+              <section class="section">
+                <div class="section-title"><span>Recovery signals</span><span class="muted">7 days</span></div>
+                <div class="line-box">
+                  <svg viewBox="0 0 280 148" preserveAspectRatio="none">
+                    <path d="M0 94 L28 88 L56 82 L84 86 L112 74 L140 76 L168 62 L196 58 L224 50 L252 42 L280 38" fill="none" stroke="#0f766e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path d="M0 40 L28 48 L56 55 L84 46 L112 58 L140 52 L168 70 L196 64 L224 78 L252 84 L280 90" fill="none" stroke="#db2777" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+                  </svg>
+                </div>
+                <div class="legend-row">
+                  <span class="legend-item"><span class="swatch" style="background:#0f766e"></span>HRV</span>
+                  <span class="legend-item"><span class="swatch" style="background:#db2777"></span>Resting HR</span>
+                </div>
+              </section>
+
+              <section class="section">
+                <div class="section-title"><span>Night summary</span><span class="muted">Actionable</span></div>
+                <div class="list">
+                  <div class="list-item"><span>Wake-ups</span><span class="tag">1 time</span></div>
+                  <div class="list-item"><span>Respiratory rate</span><span class="tag">14.8 bpm</span></div>
+                  <div class="list-item"><span>Skin temp deviation</span><span class="tag">+0.2 C</span></div>
+                </div>
+              </section>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>
